@@ -1,3 +1,11 @@
-<footer class="layout-footer">
-  Contact me at <a href="mailto:<%= metadata.email %>"><%= metadata.email %></a>
+<footer class="layout-footer flex items-center border-t border-matrix-green">
+<div class="group max-w-2xl mx-auto flex items-center mt-[3vh]">
+  Contact me at&nbsp;&nbsp;
+  <a href="mailto:<%= metadata.email %>" class="py-2 px-4 border border-matrix-green group-hover:bg-matrix-green group-hover:text-black group-hover:font-semibold">
+    <%= metadata.email %>
+    <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="size-4 hidden group-hover:inline group-hover:font-semibold">
+      <path stroke-linecap="round" stroke-linejoin="round" d="m8.25 4.5 7.5 7.5-7.5 7.5" />
+    </svg>
+  </a>
+</div>
 </footer>

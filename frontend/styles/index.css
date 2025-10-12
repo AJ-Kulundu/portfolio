@@ -50,7 +50,7 @@
 
 /* Custom layout utilities */
 @utility layout-navbar {
-  height: 10vh;
+  max-height: 10vh;
 }
 
 @utility layout-body {
@@ -58,5 +58,5 @@
 }
 
 @utility layout-footer {
-  height: 10vh;
+  max-height: 10vh;
 }

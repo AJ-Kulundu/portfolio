@@ -3,10 +3,10 @@
   <head>
     <%= render "head", metadata: site.metadata, title: data.title %>
   </head>
-  <body>
+  <body class="min-h-screen">
     <%= render Shared::Navbar.new(metadata: site.metadata, resource: resource) %>
 
-    <main class="layout-body">
+    <main class="layout-body mx-auto max-w-2xl mx-2">
       <%= yield %>
     </main>
 
