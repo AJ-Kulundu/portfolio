@@ -48,4 +48,15 @@
   };
 }
 
+/* Custom layout utilities */
+@utility layout-navbar {
+  height: 10vh;
+}
 
+@utility layout-body {
+  min-height: 80vh;
+}
+
+@utility layout-footer {
+  height: 10vh;
+}
